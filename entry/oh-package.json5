@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "登录 / 注册 / 权限 / 用户管理 / 后台日志 主模块",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}
