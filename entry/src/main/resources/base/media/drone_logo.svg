@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="250 415 580 270" width="580" height="270" role="img" aria-label="无人机图标">
+  <!-- 无人机主体（品牌蓝） -->
+  <g fill="#2f80ed">
+    <ellipse cx="372" cy="438" rx="112" ry="8"/>
+    <ellipse cx="706" cy="438" rx="112" ry="8"/>
+    <rect x="356" y="438" width="32" height="52" rx="9"/>
+    <rect x="690" y="438" width="32" height="52" rx="9"/>
+    <path d="M356 486h368a18 18 0 0 1 0 36H636l-18 38a14 14 0 0 1-13 9h-26a14 14 0 0 1-13-9l-6-16h-12l-6 16a14 14 0 0 1-13 9h-26a14 14 0 0 1-13-9l-18-38H356a18 18 0 0 1 0-36z"/>
+  </g>
+  <!-- 起落架 -->
+  <g stroke="#2f80ed" stroke-width="24" stroke-linecap="round" fill="none">
+    <path d="M470 556 L440 665"/>
+    <path d="M610 556 L640 665"/>
+  </g>
+</svg>
